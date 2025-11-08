@@ -6,6 +6,10 @@ A [Model Context Protocol](https://github.com/modelcontextprotocol) server for t
 
 This server provides integration with Linear's issue tracking system through MCP, allowing LLMs to interact with Linear issues.
 
+<a href="https://glama.ai/mcp/servers/@magarcia/mcp-server-linearapp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@magarcia/mcp-server-linearapp/badge" alt="Linear Server MCP server" />
+</a>
+
 ## Installation
 
 ### Automatic Installation
